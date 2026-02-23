@@ -6,11 +6,40 @@ Ejercicios para probar por tu cuenta cada concepto clave: compilacion, ejecucion
 
 ---
 
+## Ramas de ejercicios — Listos para usar
+
+Cada ejercicio tiene una **rama dedicada** con los archivos ya creados. Solo clona la rama y prueba:
+
+```bash
+# Clonar el repo template
+git clone https://github.com/OthmarA3/OpenEdge-VSCode-Template.git
+cd OpenEdge-VSCode-Template
+
+# Cambiar a la rama del ejercicio que quieras probar
+git checkout exercise/compile-and-debug    # Ejercicios 1 y 2
+git checkout exercise/master-debug         # Ejercicio 3
+git checkout exercise/includes-propath     # Ejercicio 4
+git checkout exercise/copilot-actions      # Ejercicios 5 y 6
+```
+
+| Rama | Ejercicios | Archivos incluidos |
+|------|------------|-------------------|
+| [`exercise/compile-and-debug`](https://github.com/OthmarA3/OpenEdge-VSCode-Template/tree/exercise/compile-and-debug) | 1 + 2 | `ejercicio1.p`, `ejercicio2.p` |
+| [`exercise/master-debug`](https://github.com/OthmarA3/OpenEdge-VSCode-Template/tree/exercise/master-debug) | 3 | `ej3-master.p`, `ej3-detalle.p` + `launch.json`/`tasks.json` actualizados |
+| [`exercise/includes-propath`](https://github.com/OthmarA3/OpenEdge-VSCode-Template/tree/exercise/includes-propath) | 4 | `ej4-formato.i`, `ejercicio4.p` |
+| [`exercise/copilot-actions`](https://github.com/OthmarA3/OpenEdge-VSCode-Template/tree/exercise/copilot-actions) | 5 + 6 | `cliente-reporte.p`, prompts y ejemplo de documentacion |
+
+> **Tip:** Con la rama, no necesitas crear archivos manualmente — solo abrir VSCode y seguir los pasos.
+
+---
+
 ## Ejercicio 1: Compilar y Ejecutar
+
+📂 **Rama:** `git checkout exercise/compile-and-debug`
 
 **Concepto:** Verificar que el entorno funciona — compilar y ejecutar un programa ABL.
 
-### Crear el archivo
+### Crear el archivo (o usar el de la rama)
 
 Crea `src/main/p/ejercicio1.p`:
 
@@ -54,9 +83,11 @@ MESSAGE "Hola " + cNombre + "!"
 
 ## Ejercicio 2: Depuracion — Archivo Individual
 
+📂 **Rama:** `git checkout exercise/compile-and-debug`
+
 **Concepto:** Depurar un programa paso a paso. Ver variables cambiar en tiempo real.
 
-### Crear el archivo
+### Crear el archivo (o usar el de la rama)
 
 Crea `src/main/p/ejercicio2.p`:
 
@@ -114,9 +145,11 @@ En cada iteracion del `FOR EACH`:
 
 ## Ejercicio 3: Depuracion — Master vs Archivo Abierto
 
+📂 **Rama:** `git checkout exercise/master-debug` — incluye `launch.json` y `tasks.json` con perfil "Debug Master" y tarea "Kill AVM"
+
 **Concepto:** Entender la diferencia entre depurar un archivo abierto y depurar desde el programa principal.
 
-### Crear 2 archivos
+### Crear 2 archivos (o usar los de la rama)
 
 **`src/main/p/ej3-master.p`** (programa principal):
 
@@ -174,9 +207,11 @@ END.
 
 ## Ejercicio 4: Includes y PROPATH
 
+📂 **Rama:** `git checkout exercise/includes-propath`
+
 **Concepto:** Crear un include, usarlo en un programa, y verificar que el PROPATH resuelve la referencia.
 
-### Crear el include
+### Crear el include (o usar el de la rama)
 
 Crea `src/main/i/ej4-formato.i`:
 
@@ -240,6 +275,8 @@ Esto le dice al compilador donde buscar los archivos `.i`.
 
 ## Ejercicio 5: Copilot — Generar Codigo con Contexto
 
+📂 **Rama:** `git checkout exercise/copilot-actions` — incluye `prompts-copilot.md` con los prompts listos y `cliente-reporte.p` para refactorizar
+
 **Concepto:** Copilot + MCP genera codigo que conoce tus tablas y tu proyecto. No es codigo generico.
 
 ### Abrir Copilot Chat
@@ -291,6 +328,8 @@ Escribe en el chat:
 ---
 
 ## Ejercicio 6: Copilot — Documentar Codigo Existente
+
+📂 **Rama:** `git checkout exercise/copilot-actions` — incluye `ejemplo-documentacion.md` con el formato esperado
 
 **Concepto:** Usar Copilot para generar documentacion tecnica de programas y tablas de la BD.
 
