@@ -57,4 +57,6 @@ El **Progress MCP Connector** es la pieza que conecta a GitHub Copilot (dentro d
 
 ---
 
+**Ver tambien:** [Obtener el MCP Connector](14-Obtener-MCP-Connector) — Pasos para solicitar acceso y configurar el conector.
+
 [Siguiente: Copilot vs ChatGPT -->](02-Copilot-vs-ChatGPT)

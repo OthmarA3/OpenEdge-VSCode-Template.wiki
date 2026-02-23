@@ -21,6 +21,9 @@
 - [12 — Integrar Proyectos](12-Integrar-Proyectos)
 - [13 — Copilot en Accion](13-Copilot-en-Accion)
 
+**Obtener el Conector**
+- [14 — Obtener MCP Connector](14-Obtener-MCP-Connector)
+
 ---
 
 [Repo Template](https://github.com/OthmarA3/OpenEdge-VSCode-Template)
