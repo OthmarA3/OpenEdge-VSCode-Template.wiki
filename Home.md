@@ -34,6 +34,7 @@ Bienvenido a la wiki del template para proyectos **Progress OpenEdge** con Visua
 11. [Depuracion](11-Depuracion)
 12. [Integrar Proyectos](12-Integrar-Proyectos)
 13. [Copilot en Accion](13-Copilot-en-Accion)
+14. [Ejercicios Practicos](15-Ejercicios-Practicos)
 
 ---
 
