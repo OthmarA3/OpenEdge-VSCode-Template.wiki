@@ -23,16 +23,17 @@ Bienvenido a la wiki del template para proyectos **Progress OpenEdge** con Visua
 
 1. [Que es MCP](01-Que-es-MCP)
 2. [Copilot vs ChatGPT](02-Copilot-vs-ChatGPT)
-3. [Instalar VSCode](04-Instalar-VSCode)
-4. [Extension OpenEdge ABL](05-Extension-OpenEdge-ABL)
-5. [Estructura del Proyecto](06-Estructura-del-Proyecto)
-6. [Settings JSON](07-Settings-JSON)
-7. [OpenEdge Project JSON](08-OpenEdge-Project-JSON)
-8. [Tasks JSON](09-Tasks-JSON)
-9. [Probar Entorno](10-Probar-Entorno)
-10. [Depuracion](11-Depuracion)
-11. [Integrar Proyectos](12-Integrar-Proyectos)
-12. [Copilot en Accion](13-Copilot-en-Accion)
+3. [Obtener MCP Connector](14-Obtener-MCP-Connector)
+4. [Instalar VSCode](04-Instalar-VSCode)
+5. [Extension OpenEdge ABL](05-Extension-OpenEdge-ABL)
+6. [Estructura del Proyecto](06-Estructura-del-Proyecto)
+7. [Settings JSON](07-Settings-JSON)
+8. [OpenEdge Project JSON](08-OpenEdge-Project-JSON)
+9. [Tasks JSON](09-Tasks-JSON)
+10. [Probar Entorno](10-Probar-Entorno)
+11. [Depuracion](11-Depuracion)
+12. [Integrar Proyectos](12-Integrar-Proyectos)
+13. [Copilot en Accion](13-Copilot-en-Accion)
 
 ---
 

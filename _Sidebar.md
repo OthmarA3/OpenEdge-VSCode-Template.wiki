@@ -5,6 +5,7 @@
 **MCP Connector**
 - [01 — Que es MCP](01-Que-es-MCP)
 - [02 — Copilot vs ChatGPT](02-Copilot-vs-ChatGPT)
+- [14 — Obtener MCP Connector](14-Obtener-MCP-Connector)
 
 **Configuracion**
 - [04 — Instalar VSCode](04-Instalar-VSCode)
@@ -19,9 +20,6 @@
 **Copilot en Accion**
 - [12 — Integrar Proyectos](12-Integrar-Proyectos)
 - [13 — Copilot en Accion](13-Copilot-en-Accion)
-
-**Obtener el Conector**
-- [14 — Obtener MCP Connector](14-Obtener-MCP-Connector)
 
 ---
 
