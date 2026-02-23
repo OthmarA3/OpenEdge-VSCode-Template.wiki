@@ -153,4 +153,33 @@ La combinacion de **VSCode + Extension ABL + Copilot** convierte lo que antes er
 
 ---
 
+## Probar los ejemplos
+
+Puedes ver el resultado de Copilot en las ramas de ejemplo, sin necesidad de tener Copilot configurado:
+
+### CRUD sports2000
+
+```bash
+git clone https://github.com/OthmarA3/OpenEdge-VSCode-Template.git
+cd OpenEdge-VSCode-Template
+git checkout example/crud-sports2000
+code .
+```
+
+- Abre `src/main/w/department_crud.w` — es el CRUD completo generado por Copilot
+- Revisa `src/main/i/val-rfc.i` — include de validacion
+- Ejecuta con `Tasks: Run Task` → **Run ABL GUI** para ver la aplicacion en funcionamiento
+
+### Documentacion generada con Copilot
+
+```bash
+git checkout example/with-copilot-docs
+```
+
+- Abre la carpeta `docs/` — contiene `department_crud.md` y `tablas_clave.md`
+- Son ejemplos de la documentacion que Copilot genera a partir de tus programas y tu esquema de BD
+- Estos archivos sirven como contexto adicional para que Copilot genere mejores sugerencias
+
+---
+
 [<< 12 — Integrar Proyectos](12-Integrar-Proyectos) | [Inicio >>](Home)

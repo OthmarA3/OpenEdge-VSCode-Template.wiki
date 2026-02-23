@@ -176,4 +176,25 @@ Actualiza tambien `startup.pf` si necesitas parametros adicionales de conexion o
 
 ---
 
+## Probar el ejemplo
+
+La rama `example/legacy-migration` tiene un proyecto legacy ya migrado a la estructura del template. Puedes usarla para ver como queda la organizacion:
+
+```bash
+git clone https://github.com/OthmarA3/OpenEdge-VSCode-Template.git
+cd OpenEdge-VSCode-Template
+git checkout example/legacy-migration
+code .
+```
+
+### Que observar
+
+1. Abre `openedge-project.json` — ve como el `buildPath` tiene las carpetas de `src/main/` configuradas como `propath`
+2. En el explorador lateral, observa la estructura: archivos `.p` en `src/main/p/`, archivos `.i` en `src/main/i/`
+3. Compara con la carpeta `before/` que muestra como estaban los archivos **antes** de migrar (todos revueltos)
+
+> Esta rama es un ejemplo visual del antes y despues de la migracion.
+
+---
+
 [<< 11 — Depuracion](11-Depuracion) | [13 — Copilot en Accion >>](13-Copilot-en-Accion)

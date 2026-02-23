@@ -84,6 +84,21 @@ Ya puedes empezar a trabajar con tu proyecto real.
 
 ---
 
+## Alternativa: usar la rama de ejemplo
+
+Si prefieres no crear el archivo manualmente, puedes usar la rama `example/hello-world` que ya incluye `hello.p`:
+
+```bash
+git clone https://github.com/OthmarA3/OpenEdge-VSCode-Template.git
+cd OpenEdge-VSCode-Template
+git checkout example/hello-world
+code .
+```
+
+En el explorador lateral de VSCode veras `src/main/p/hello.p` listo para compilar y ejecutar.
+
+---
+
 ## Si no funciona...
 
 ### Error: "prowin.exe no encontrado"

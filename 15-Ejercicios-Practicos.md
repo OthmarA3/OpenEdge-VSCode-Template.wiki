@@ -31,6 +31,18 @@ git checkout exercise/copilot-actions      # Ejercicios 5 y 6
 
 > **Tip:** Con la rama, no necesitas crear archivos manualmente — solo abrir VSCode y seguir los pasos.
 
+### Abrir en VSCode
+
+Despues de hacer `git checkout`, abre el proyecto en VSCode:
+
+```bash
+code .
+```
+
+En el **explorador lateral** (Ctrl+Shift+E), verifica que la carpeta `src/main/p/` contiene los archivos del ejercicio. Si los ves, estas listo para empezar.
+
+> **Alternativa:** Si prefieres escribir el codigo tu mismo, quedate en la rama `main` (template limpio) y sigue las instrucciones de "Crear el archivo" en cada ejercicio.
+
 ---
 
 ## Ejercicio 1: Compilar y Ejecutar
@@ -38,6 +50,10 @@ git checkout exercise/copilot-actions      # Ejercicios 5 y 6
 📂 **Rama:** `git checkout exercise/compile-and-debug`
 
 **Concepto:** Verificar que el entorno funciona — compilar y ejecutar un programa ABL.
+
+> **Objetivo:** Confirmar que el entorno compila y ejecuta correctamente.
+>
+> **Resultado esperado:** El archivo `build/main/p/ejercicio1.r` se genera sin errores. En modo GUI aparece una ventana con "Hola Odesa!". En modo Batch se imprime el texto en la terminal de VSCode.
 
 ### Crear el archivo (o usar el de la rama)
 
@@ -86,6 +102,10 @@ MESSAGE "Hola " + cNombre + "!"
 📂 **Rama:** `git checkout exercise/compile-and-debug`
 
 **Concepto:** Depurar un programa paso a paso. Ver variables cambiar en tiempo real.
+
+> **Objetivo:** Usar el depurador para inspeccionar variables sin modificar codigo.
+>
+> **Resultado esperado:** El breakpoint se activa dentro del `FOR EACH`. En el panel Variables ves `dTotal`, `iCuenta` y `Customer` cambiando en cada iteracion. F10 avanza linea por linea.
 
 ### Crear el archivo (o usar el de la rama)
 
@@ -149,6 +169,12 @@ En cada iteracion del `FOR EACH`:
 
 **Concepto:** Entender la diferencia entre depurar un archivo abierto y depurar desde el programa principal.
 
+> **Objetivo:** Entender por que depurar desde el master es mas poderoso que depurar un archivo individual.
+>
+> **Resultado esperado:**
+> - **Prueba A:** El breakpoint se activa solo en `ej3-detalle.p`. Call Stack muestra un solo nivel.
+> - **Prueba B:** Los breakpoints se activan en ambos archivos. Call Stack muestra la cadena `ej3-master.p` → `ej3-detalle.p`. Aparecen 3 MESSAGEs en orden: "Inicio master", nombres de clientes, "Fin master".
+
 ### Crear 2 archivos (o usar los de la rama)
 
 **`src/main/p/ej3-master.p`** (programa principal):
@@ -210,6 +236,10 @@ END.
 📂 **Rama:** `git checkout exercise/includes-propath`
 
 **Concepto:** Crear un include, usarlo en un programa, y verificar que el PROPATH resuelve la referencia.
+
+> **Objetivo:** Verificar que includes se resuelven via PROPATH y depurar dentro de ellos con F11.
+>
+> **Resultado esperado:** `ejercicio4.p` compila sin error (el include se resuelve). Al ejecutar, los nombres de los clientes aparecen en Title Case. Al depurar con F11 (Step Into), VSCode entra dentro del archivo `.i` y puedes recorrerlo linea por linea.
 
 ### Crear el include (o usar el de la rama)
 
@@ -279,6 +309,13 @@ Esto le dice al compilador donde buscar los archivos `.i`.
 
 **Concepto:** Copilot + MCP genera codigo que conoce tus tablas y tu proyecto. No es codigo generico.
 
+> **Objetivo:** Comprobar que Copilot + MCP genera codigo con tablas y campos reales, no generico.
+>
+> **Resultado esperado:**
+> - **Prompt 1:** Genera un `FOR EACH Customer` con campos reales (`Name`, `City`, `Balance`), no tablas inventadas.
+> - **Prompt 2:** Genera un `.i` que usa `LENGTH()` para validar el RFC.
+> - **Prompt 3:** Separa la logica en un include (`src/main/i/`) y el programa principal lo referencia con `{src/main/i/nombre.i}`.
+
 ### Abrir Copilot Chat
 
 Presiona `Ctrl+Shift+I` o haz clic en el icono de Copilot en la barra lateral.
@@ -332,6 +369,10 @@ Escribe en el chat:
 📂 **Rama:** `git checkout exercise/copilot-actions` — incluye `ejemplo-documentacion.md` con el formato esperado
 
 **Concepto:** Usar Copilot para generar documentacion tecnica de programas y tablas de la BD.
+
+> **Objetivo:** Generar documentacion tecnica automatica y entender el ciclo docs ↔ IA.
+>
+> **Resultado esperado:** Copilot genera un Markdown con descripcion, tablas usadas, flujo de ejecucion y parametros. El archivo se guarda en `docs/`. Al tener mas documentacion en `docs/`, las sugerencias de Copilot mejoran porque tiene mas contexto.
 
 ### Documentar un programa
 
