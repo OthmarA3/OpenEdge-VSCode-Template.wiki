@@ -138,6 +138,105 @@ Ademas de los breakpoints simples (clic en el margen), puedes:
 
 ---
 
+## Depurar desde el programa principal (Master)
+
+Cuando tu aplicacion tiene un programa principal que llama a otros con `RUN`, no necesitas depurar archivo por archivo. Puedes depurar **toda la cadena** desde el punto de entrada.
+
+### El concepto
+
+En lugar de ejecutar `${file}` (el archivo abierto), creas una tarea que siempre ejecuta tu programa principal. Cualquier breakpoint en archivos llamados via `RUN` o `{include}` sera alcanzado durante la ejecucion.
+
+### Paso 1: Agregar tarea para el programa master
+
+En `.vscode/tasks.json`, agrega estas dos tareas:
+
+```json
+{
+  "label": "Run Master",
+  "type": "shell",
+  "command": "${config:abl.configuration.runtimes.0.path}\\bin\\_progres.exe",
+  "args": [
+    "-b",
+    "-p", "src/main/p/master.p",
+    "-pf", "${workspaceFolder}\\startup.pf",
+    "-debugReady", "3099"
+  ],
+  "presentation": {
+    "reveal": "always",
+    "panel": "shared"
+  },
+  "problemMatcher": []
+},
+{
+  "label": "Kill AVM",
+  "type": "shell",
+  "command": "taskkill",
+  "args": ["/IM", "_progres.exe", "/F"],
+  "presentation": {
+    "reveal": "silent"
+  },
+  "problemMatcher": []
+}
+```
+
+| Tarea | Proposito |
+|-------|-----------|
+| **Run Master** | Ejecuta tu programa principal con `-debugReady 3099` para que conecte al debugger |
+| **Kill AVM** | Mata el proceso `_progres.exe` al terminar — evita procesos colgados |
+
+> **Nota:** Cambia `src/main/p/master.p` por la ruta real de tu programa principal. Si es GUI, usa `prowin.exe` en lugar de `_progres.exe` y quita `-b`.
+
+### Paso 2: Agregar perfil de depuracion con limpieza automatica
+
+En `.vscode/launch.json`, agrega esta configuracion:
+
+```json
+{
+  "name": "Debug Master",
+  "type": "abl",
+  "request": "attach",
+  "hostname": "127.0.0.1",
+  "mode": "legacy",
+  "port": 3099,
+  "localRoot": "${workspaceFolder}",
+  "pause": true,
+  "postDebugTask": "Kill AVM"
+}
+```
+
+La clave es `postDebugTask`: cuando terminas la sesion de debug, VSCode ejecuta automaticamente la tarea "Kill AVM" para limpiar el proceso.
+
+### Paso 3: Flujo de depuracion
+
+1. **Abre cualquier archivo** donde quieras poner breakpoints (el master, un include, un sub-programa)
+2. **Coloca breakpoints** en las lineas que te interesen
+3. Selecciona **"Debug Master"** en el panel Run and Debug
+4. Presiona **F5** — VSCode empieza a escuchar en puerto 3099
+5. Ejecuta la tarea: `Ctrl+Shift+P` > "Tasks: Run Task" > **"Run Master"**
+6. El programa conecta al debugger (gracias a `-debugReady 3099`)
+7. **Cualquier breakpoint se activa** — sin importar en que archivo este
+8. Al terminar (Shift+F5), `postDebugTask` mata el proceso automaticamente
+
+### El parametro `-debugReady`
+
+```
+-debugReady <puerto>
+```
+
+Este parametro le dice al motor ABL (AVM) que se conecte al debugger en el puerto especificado. Es lo que permite que VSCode intercepte la ejecucion.
+
+- Sin `-debugReady`: el programa se ejecuta normalmente, sin debug
+- Con `-debugReady 3099`: el programa busca un debugger en puerto 3099 al iniciar
+
+### Ventajas de este enfoque
+
+- **Un solo punto de entrada** — siempre depuras desde el master
+- **Breakpoints en cualquier archivo** — master, includes, sub-programas llamados con RUN
+- **Limpieza automatica** — no se quedan procesos colgados despues de depurar
+- **Call Stack completo** — ves la cadena de llamadas: master > sub-programa > include
+
+---
+
 ## Ya no necesitas MESSAGE para depurar
 
 Antes:
