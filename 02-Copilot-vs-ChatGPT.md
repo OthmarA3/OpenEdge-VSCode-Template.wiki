@@ -101,4 +101,4 @@ END.
 
 ---
 
-[<-- Anterior: Que es MCP](01-Que-es-MCP) | [Siguiente: Plan de Implementacion -->](03-Plan-Implementacion)
+[<-- Anterior: Que es MCP](01-Que-es-MCP) | [Siguiente: Instalar VSCode -->](04-Instalar-VSCode)

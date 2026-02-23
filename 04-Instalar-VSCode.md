@@ -63,4 +63,4 @@ Ahora estas listo para instalar las extensiones necesarias para OpenEdge ABL.
 
 ---
 
-[<-- Anterior: Plan de Implementacion](03-Plan-Implementacion) | [Siguiente: Extension OpenEdge ABL -->](05-Extension-OpenEdge-ABL)
+[<-- Anterior: Copilot vs ChatGPT](02-Copilot-vs-ChatGPT) | [Siguiente: Extension OpenEdge ABL -->](05-Extension-OpenEdge-ABL)

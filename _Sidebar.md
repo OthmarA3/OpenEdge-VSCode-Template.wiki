@@ -5,7 +5,6 @@
 **MCP Connector**
 - [01 — Que es MCP](01-Que-es-MCP)
 - [02 — Copilot vs ChatGPT](02-Copilot-vs-ChatGPT)
-- [03 — Plan de Implementacion](03-Plan-Implementacion)
 
 **Configuracion**
 - [04 — Instalar VSCode](04-Instalar-VSCode)
