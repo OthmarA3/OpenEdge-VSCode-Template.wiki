@@ -1,29 +1,13 @@
-### [Home](Home)
+**Guía de referencia**
 
----
-
-**MCP Connector**
-- [01 — Que es MCP](01-Que-es-MCP)
-- [02 — Copilot vs ChatGPT](02-Copilot-vs-ChatGPT)
-- [14 — Obtener MCP Connector](14-Obtener-MCP-Connector)
-
-**Configuracion**
-- [04 — Instalar VSCode](04-Instalar-VSCode)
-- [05 — Extension OpenEdge ABL](05-Extension-OpenEdge-ABL)
-- [06 — Estructura del Proyecto](06-Estructura-del-Proyecto)
-- [07 — Settings JSON](07-Settings-JSON)
-- [08 — OpenEdge Project JSON](08-OpenEdge-Project-JSON)
-- [09 — Tasks JSON](09-Tasks-JSON)
-- [10 — Probar Entorno](10-Probar-Entorno)
-- [11 — Depuracion](11-Depuracion)
-
-**Copilot en Accion**
-- [12 — Integrar Proyectos](12-Integrar-Proyectos)
-- [13 — Copilot en Accion](13-Copilot-en-Accion)
-
-**Ejercicios**
-- [15 — Ejercicios Practicos](15-Ejercicios-Practicos)
-
----
-
-[Repo Template](https://github.com/OthmarA3/OpenEdge-VSCode-Template)
+- [[Home]]
+- [[01 Qué es MCP]]
+- [[02 Instalar MCP Connector]]
+- [[03 Settings JSON]]
+- [[04 OpenEdge Project JSON]]
+- [[05 Startup PF]]
+- [[06 Tasks JSON]]
+- [[07 Depuración]]
+- [[08 Prueba de Conexión]]
+- [[09 Gitignore]]
+- [[10 Copilot en Acción]]
