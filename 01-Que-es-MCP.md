@@ -28,3 +28,6 @@ Cuando le pides "genera un FOR EACH de Customer", Copilot sabe que Customer tien
 ## Resumen
 
 MCP Connector es un puente entre Copilot y tu proyecto Progress. Sin el puente, Copilot adivina. Con el puente, Copilot conoce tu código.
+
+---
+< [[Home]] | [[02 Instalar MCP Connector]] >

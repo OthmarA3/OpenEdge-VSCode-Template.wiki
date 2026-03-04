@@ -66,3 +66,6 @@ El `dependsOn` resuelve esto automáticamente, pero si ocurre:
 ## Cómo ejecutar una tarea
 
 `Ctrl+Shift+P` → escribir **"Tasks: Run Task"** → seleccionar la tarea deseada.
+
+---
+< [[05 Startup PF]] | [[07 Depuracion]] >

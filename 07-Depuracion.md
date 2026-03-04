@@ -61,3 +61,6 @@ Una vez conectado y detenido en un breakpoint:
 | **F5** (Continue) | Seguir hasta el siguiente breakpoint |
 
 A la izquierda puedes ver las **variables con sus valores en tiempo real**.
+
+---
+< [[06 Tasks JSON]] | [[08 Prueba de Conexion]] >

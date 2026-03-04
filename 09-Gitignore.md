@@ -49,3 +49,6 @@ credenciales/
 | `*.lk` | Lock files de la base de datos |
 | `*.lg` | Log files de Progress |
 | `clientlog*.log` | Logs del cliente |
+
+---
+< [[08 Prueba de Conexion]] | [[10 Copilot en Accion]] >

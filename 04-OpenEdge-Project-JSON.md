@@ -99,3 +99,6 @@ Define la raíz una sola vez y la extensión se encarga del resto.
 | `parameterFile` | Apunta al `startup.pf` con los parámetros de conexión |
 
 > Sin este archivo, la extensión no conoce tus tablas. Y sin las tablas, ni la extensión ni el MCP Connector pueden ayudarte bien.
+
+---
+< [[03 Settings JSON]] | [[05 Startup PF]] >

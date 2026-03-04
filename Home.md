@@ -50,3 +50,6 @@ OpenEdge-VSCode-Template/
 ## Navegación del wiki
 
 Usa la barra lateral para navegar por las secciones. Cada página cubre un tema específico de la configuración y uso del entorno.
+
+---
+**Siguiente:** [[01 Que es MCP]] >

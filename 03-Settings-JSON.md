@@ -50,3 +50,6 @@ Si tienes varias versiones de OpenEdge instaladas, puedes listar todas y elegir 
 ## Verificación
 
 Después de clonar el repo, abrir este archivo y **verificar que la ruta corresponde a tu instalación de Progress**.
+
+---
+< [[02 Instalar MCP Connector]] | [[04 OpenEdge Project JSON]] >

@@ -66,3 +66,6 @@ La extensión no está en el Marketplace de VSCode. Se descarga desde el Custome
 3. El botón debería cambiar a verde o mostrar indicador de conexión
 
 > Cuando generes tu propia API key, vuelves a este botón para actualizarla.
+
+---
+< [[01 Que es MCP]] | [[03 Settings JSON]] >

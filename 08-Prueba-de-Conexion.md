@@ -30,3 +30,6 @@ Busca el primer registro de la tabla Customer. Si lo encuentra, muestra el nombr
 | No se encontró la tabla | `.df` mal referenciado | Verificar `dumpFile` en `openedge-project.json` |
 | prowin.exe no encontrado | Ruta incorrecta | Verificar la ruta en `tasks.json` y `settings.json` |
 | Error de conexión a BD | Ruta de BD incorrecta | Verificar `startup.pf` — la ruta debe ser relativa al proyecto |
+
+---
+< [[07 Depuracion]] | [[09 Gitignore]] >
