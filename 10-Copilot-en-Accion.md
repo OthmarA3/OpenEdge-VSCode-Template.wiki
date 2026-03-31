@@ -55,4 +55,4 @@ Sin abrir el diccionario de datos ni buscar el `.df`, Copilot te da toda la estr
 - Crear programas desde cero basados en tus tablas reales
 
 ---
-< [[09 Gitignore]] | [[Home]]
+< [[09 Gitignore]] | [[11 Code Quality CABL]] >
